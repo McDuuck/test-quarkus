@@ -1,0 +1,17 @@
+openapi: 3.0.3
+info:
+  title: test-quarkus API
+  version: 0.0.1
+paths:
+  /system/ping:
+    get:
+      operationId: systemPing
+      tags:
+        - System
+      responses:
+        "200":
+          description: OK
+          content:
+            application/json:
+              schema:
+                type: string
